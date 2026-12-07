@@ -72,8 +72,6 @@ adata = ad.AnnData(counts_norm.T.copy())
 sc.pp.log1p(adata)
 ```
 
-<<Полный код: ячейка 10 и ячейка 12 ноутбука.>>
-
 ## 4. Heatmap маркерных генов
 
 Маркерные гены (23): Ctsl, Psmb11, Prss16, Ascl1, Sox4, Ccl21a, Apoe, Ly6a, Ccl21c, Aire, Hdc, Ubd, Cd52, Ccl20, Serpinb6a, Ly6d, Pigr, Car8, Lcn2, Trpm5, Avil, Gnb3, Lrmp. Все присутствуют в данных. Клетки упорядочены по типу, гены кластеризованы иерархически. Показано `log(CPM + 1)`.
